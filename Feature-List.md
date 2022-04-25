@@ -16,7 +16,7 @@ Vapor, a Steam clone, is a website for users to
 * Logged in users can edit and delete their own Game Listings.
 * Logged in users can view Game Listings Page.
 
-## 3. Reviews
+## 3. Reviews(CRUD)
 
 * Logged in users can post Reviews on Specific Game Listings.
 * Logged in users can edit and delete their own Reviews.
