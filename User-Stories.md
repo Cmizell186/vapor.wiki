@@ -129,7 +129,7 @@ Acceptance Criteria:
     * I can click an "add to cart" button to add the game to my cart
       * So that I can see the game in my cart and decide whether or not to checkout
 
-### View Cart Contents
+### Read Cart Contents
 
 * As a logged in user, I want to be able to view the number and titles of the games in my cart.
   * When I'm on the `/cart` page:
@@ -153,3 +153,26 @@ Acceptance Criteria:
 * The form should clearly indicate what information is necessary
 * If the form is submitted with invalid data, the form should re-render with error messages
 * If the form is submitted correctly, I should be redirected to a confirmation page and then my games library page
+
+
+
+***
+
+## Game Library
+
+# Reviews
+## Read
+* As a user or demo user, I can navigate to my Game Library where I can view the number and the list of all the games that I have purchased
+
+Acceptance Criteria:
+
+* There should be a nav link to my Game Library page
+
+## Delete
+* As a logged in user, I can delete/remove the games I have purchased from my Game Library
+  * so that I can remove my own content if I prefer
+
+Acceptance Criteria: 
+* Games owned by the logged in user should display a delete button
+* Confirm that user wants to delete
+* Deleted games should be removed from list without causing a refresh
