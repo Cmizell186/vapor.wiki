@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/89172742/165214254-41a4f6d9-d22f-40b3-b69a-b63261191bbe.png)
+
 # **Database Schema**
 
 ## `users`
