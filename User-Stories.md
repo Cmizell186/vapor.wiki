@@ -117,3 +117,39 @@ Acceptance Criteria:
 * Reviews by the logged in user should display a delete button
 * Confirm that user wants to delete
 * Deleted posts should be removed from list without causing a refresh
+
+
+***
+## Add to Cart
+
+### Add
+
+* As a logged in user, I want to be able to add a specific game(s) to my shopping cart
+  * When I'm on the `/games/:id` page:
+    * I can click an "add to cart" button to add the game to my cart
+      * So that I can see the game in my cart and decide whether or not to checkout
+
+### View Cart Contents
+
+* As a logged in user, I want to be able to view the number and titles of the games in my cart.
+  * When I'm on the `/cart` page:
+    * I can view a list of all the games I have added to my cart.
+      * So that I can have the choice to remove specific games in my cart or to checkout and purchase the game(s).
+
+### Remove from Cart
+
+* As a logged in user, I want to be able to click on a 'Remove' button to delete a game from my shopping cart
+  * When I'm on the `/cart page:
+    * I can click "Remove" to permanently delete a game from my cart
+      * So that when I decide against buying a game and remove it, I can.
+
+### Checkout from Cart
+* As a logged in user, I want to be able to click on a 'Checkout' button to navigate to the checkout page and commit to purchasing the games in my shopping cart
+  * When I'm on the `/checkout page:
+    * I can submit required payment information in order to purchase the game and add it to my games library
+
+Acceptance Criteria:
+
+* The form should clearly indicate what information is necessary
+* If the form is submitted with invalid data, the form should re-render with error messages
+* If the form is submitted correctly, I should be redirected to a confirmation page and then my games library page
