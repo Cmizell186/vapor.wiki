@@ -47,7 +47,7 @@
     * I can create and submit a new game.
       * So that I can make my game available to potential customers and other users.
 
-### Viewing Game Listings
+### View/Read Game Listings
 
 * As a logged in user, I want to be able to view a selection Game Listings.
   * When I'm on the `/` page:
@@ -129,7 +129,7 @@ Acceptance Criteria:
     * I can click an "add to cart" button to add the game to my cart
       * So that I can see the game in my cart and decide whether or not to checkout
 
-### Read Cart Contents
+### Read/View Cart Contents
 
 * As a logged in user, I want to be able to view the number and titles of the games in my cart.
   * When I'm on the `/cart` page:
@@ -160,8 +160,7 @@ Acceptance Criteria:
 
 ## Game Library
 
-# Reviews
-## Read
+## Read/View Library
 * As a user or demo user, I can navigate to my Game Library where I can view the number and the list of all the games that I have purchased
 
 Acceptance Criteria:
