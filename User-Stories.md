@@ -75,8 +75,9 @@
 
 ***
 
-# Reviews
-## Read
+## Reviews
+
+### Read
 * As a user or demo user, I can navigate to a Game Listing where I can view a sampling of associated user Reviews.
   * so that I can see the most recent Reviews for the game
 
@@ -85,7 +86,7 @@ Acceptance Criteria:
 * There should be a nav link to login/signup page
 * The list of Reviews should be easy to read and tell apart from one another
 
-## Create
+### Create
 * As a logged in user, I can create a new Review for a game I have purchased
   * so that I can share my thoughts and experiences with a specific game
 * As a guest user, I can only view Reviews
@@ -96,7 +97,7 @@ Acceptance Criteria:
 * If the form is submitted with invalid data, the form should re-render with error messages
 * If the form is submitted correctly, I should be redirected to the Game Listing page
 
-## Update
+### Update
 * As a logged in user, I can edit my Reviews
   * so that I can fix errors or update my thoughts on my experience with the specific game
 
@@ -109,7 +110,7 @@ Acceptance Criteria:
   * Post must have at least one character
 * If the form is submitted correctly, I should be redirected to Game Listing page
 
-## Delete
+### Delete
 * As a logged in user, I can delete my own Reviews
   * so that I can remove my own content if I prefer
 
@@ -160,14 +161,14 @@ Acceptance Criteria:
 
 ## Game Library
 
-## Read/View Library
+### Read/View Library
 * As a user or demo user, I can navigate to my Game Library where I can view the number and the list of all the games that I have purchased
 
 Acceptance Criteria:
 
 * There should be a nav link to my Game Library page
 
-## Delete
+### Delete
 * As a logged in user, I can delete/remove the games I have purchased from my Game Library
   * so that I can remove my own content if I prefer
 
