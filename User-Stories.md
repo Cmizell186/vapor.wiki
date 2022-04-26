@@ -72,3 +72,48 @@
   * When I'm on the `/games`, `/games/:id`, or `/users/:id/games` pages:
     * I can click "Delete" to permanently delete a Game Listing I have submitted.
       * So that when I need to remove a game completely from the Vapor platform, I can.
+
+***
+
+# Reviews
+## Read
+* As a user or demo user, I can navigate to a Game Listing where I can view a sampling of associated user Reviews.
+  * so that I can see the most recent Reviews for the game
+
+Acceptance Criteria:
+
+* There should be a nav link to login/signup page
+* The list of Reviews should be easy to read and tell apart from one another
+
+## Create
+* As a logged in user, I can create a new Review for a game I have purchased
+  * so that I can share my thoughts and experiences with a specific game
+* As a guest user, I can only view Reviews
+
+Acceptance Criteria:
+
+* The form should clearly indicate what information is necessary
+* If the form is submitted with invalid data, the form should re-render with error messages
+* If the form is submitted correctly, I should be redirected to the Game Listing page
+
+## Update
+* As a logged in user, I can edit my Reviews
+  * so that I can fix errors or update my thoughts on my experience with the specific game
+
+Acceptance Criteria:
+
+* There should be a edit on each Review (that the logged in user owns) to display an edit form for the post
+* When submitted, an edited post should change without refreshing the page
+* Form should be pre-filled with current post content
+* If the form is submitted with invalid data, the form should re-render with error messages
+  * Post must have at least one character
+* If the form is submitted correctly, I should be redirected to Game Listing page
+
+## Delete
+* As a logged in user, I can delete my own Reviews
+  * so that I can remove my own content if I prefer
+
+Acceptance Criteria: 
+* Reviews by the logged in user should display a delete button
+* Confirm that user wants to delete
+* Deleted posts should be removed from list without causing a refresh
