@@ -2,97 +2,129 @@
 
 ```javascript
 {
-   users: {
-      1: {
-         id: 1,
-         username: "Demo",
-         email: "demo@aa.io"
-email: "demo@aa.io"
-
+  users: {
+     1: {
+        id: 1,
+        first_name: "Jared",
+        last_name: "Kunhart",
+        username: "Demo",
+        email: "demo@aa.io",
+        password: "1234password",
+        profile_pic: "http://someurl"
+     },
+  },
+  games: {
+     1: {
+        id: 1,
+        title: "Elden Ring",
+        description: "This game is a game about fighting bosses",
+        genre: "RPG",
+        release_date: "2-25-22",
+        is_mature: True,
+        img: "url",
+        developer: "Developer name"
+     },
+     2: {
+        id: 1,
+        title: "Elden Ring",
+        description: "This game is a game about fighting bosses",
+        genre: "RPG",
+        release_date: "2-25-22",
+        is_mature: True,
+        img: "url",
+        developer: "Developer name"
+     },
+  },
+  reviews: {
+     1: {
+        id: 1,
+        is_recommended: True,
+        content: "Some review",
+        game_id: 1,
+        user_id: 1
+     },
+     2: {
+        id: 2,
+        is_recommended: True,
+        content: "Some review 2",
+        game_id: 2,
+        user_id: 2
+     },
+     3: {
+        id: 3,
+        is_recommended: False,
+        content: "Some review 3",
+        game_id: 1,
+        user_id: 1
+     },
+     4: {
+        id: 4,
+        is_recommended: False,
+        content: "Some review 2",
+        game_id: 2,
+        user_id: 2
+     },
+  },
+  cart: {
+    1: {
+      id: 1,
+      user_id: 1,
+      game_id: 1
       },
-   },
-   todolists: {
-      1: {
-         id: 1,
-         title: "Chores",
-         description: "",
-         todo_item_ids: [1, 2, 3, 4]
-      },
-      2: {
-         id: 2,
-         title: "Groceries",
-         description: "Things I've eaten and need more of",
-         todo_item_ids: [5, 6, 7, 8]
-      },
-   },
-   todos: {
-      1: {
-         id: 1,
-         title: "Kitchen counters",
-         description: "disinfect and rinse",
-         complete: false,
-         todolist_id: 1
-      },
-      2: {
-         id: 2,
-         title: "Clean toilet",
-         description: "disinfect and rinse",
-         complete: false,
-         todolist_id: 1
-      },
-      3: {
-         id: 3,
-         title: "Vacuum living room",
-         description: "",
-         complete: true,
-         todolist_id: 1
-      },
-      4: {
-         id: 4,
-         title: "Laundry",
-         description: "Wash, Dry, Fold AND put it away, please",
-         complete: false,
-         todolist_id: 1
-      },
-      5: {
-         id: 5,
-         title: "Bananas",
-         description: "organic, slightly green",
-         complete: false,
-         todolist_id: 2
-      },
-      6: {
-         id: 6,
-         title: "Eggs",
-         description: "",
-         complete: false,
-         todolist_id: 2
-      },
-      7: {
-         id: 7,
-         title: "Bread",
-         description: "",
-         complete: false,
-         todolist_id: 2
-      },
-      8: {
-         id: 8,
-         title: "Peanut Butter",
-         description: "it better be crunchy",
-         complete: false,
-         todolist_id: 2
-      },
-   },
-   session: {
-      user: {
-         id: 1,
-         name: 'Demo'
+    2: {
+      id: 2,
+      user_id: 2,
+      game_id: 2
       }
-   },
-   errors: [
-         "Unauthorized",
-         "Incorrect username/password combination",
-         "Title cannot exceed 20 characters in length"
-      ]
+    },
+  library: {
+    1: {
+      id: 1,
+      user_id: 1,
+      game_id: 1
+      },
+    2: {
+      id: 2,
+      user_id: 2,
+      game_id: 2
+      }
+  },
+  link_tag: {
+    1: {
+      id: 1,
+      tag_id: 3,
+      game_id: 1
+    },
+    2: {
+      id: 2,
+      tag_id: 2,
+      game_id: 2
+    },
+  },
+  tag: {
+    1: {
+      id: 1, 
+      title: "Action"
+    },
+    2: {
+      id: 2, 
+      title: "RPG"
+    },
+    3: {
+      id: 3, 
+      title: "Horror"
+    },
+  },
+  session: {
+     user: {
+        id: 1,
+        name: 'Demo'
+     }
+  },
+  errors: [
+        "Unauthorized",
+        "Incorrect username/password combination",
+        "Title cannot exceed 20 characters in length"
+     ]
 }
 ```
