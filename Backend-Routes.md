@@ -31,15 +31,14 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user will have a library with their bought games. We can get, add, or delete from library. (we need to find the entries that match the user id when finding their owned games)
   
-  * `POST /api/library/`
-  * `GET /api/libary/:userid`
+  * `POST /api/library/:userid`
+  * `GET /api/library/:userid`
   * `DELETE /api/library/:userid/`
 
 ## Tags
 
 * In order to find games based on tags/genre we want to be able to get from tags.
   
-  * `POST /api/tags/` --- maybe
   * `GET /api/tags/id`
 
 
