@@ -27,7 +27,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `PUT /api/carts/:id/`
   * `DELETE /api/carts/:id/`
 
-## library
+## Library
 
 * A logged in user will have a library with their bought games. We can get, add, or delete from library. (we need to find the entries that match the user id when finding their owned games)
   
@@ -35,7 +35,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `GET /api/libary/:userid`
   * `DELETE /api/library/:userid/`
 
-## tags
+## Tags
 
 * In order to find games based on tags/genre we want to be able to get from tags.
   
