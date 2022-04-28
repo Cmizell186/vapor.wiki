@@ -1,5 +1,5 @@
 
-![-db](https://user-images.githubusercontent.com/89172742/165842500-56b55494-41ce-4228-95e9-07e4d5275511.png)
+![-db](https://user-images.githubusercontent.com/89172742/165843341-eec2a072-1513-443e-b954-ba0883d9fd81.png)
 
 [DB Schema link](https://dbdiagram.io/d/6267322c95e7f23c616f4457)
 
@@ -39,10 +39,10 @@
 | id            | integer   | not null, primary key |
 | isrecommended | boolean   | not null              |
 | content       | text      | not null              |
-| gameid        | int       | not null              |
-| userId        | integer   | not null, foreign key |
+| game_id       | int       | not null              |
+| user_id       | integer   | not null, foreign key |
 
-* `userId` references `users` table
+* `user_id` references `users` table
 
 ## `Cart`
 
@@ -59,16 +59,16 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| userId        | integer   | not null, indexed, foreign key |
-| gameId        | integer   | not null, indexed, foreign key |
+| user_id       | integer   | not null, indexed, foreign key |
+| game_id       | integer   | not null, indexed, foreign key |
 
 ## `Linktag`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| tagId         | integer   | not null, indexed, foreign key |
-| gameId        | integer   | not null, indexed, foreign key |
+| tag_id        | integer   | not null, indexed, foreign key |
+| game_id       | integer   | not null, indexed, foreign key |
 
 ## `Tags`
 
