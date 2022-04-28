@@ -1,5 +1,6 @@
 
-![-db](https://user-images.githubusercontent.com/89172742/165637102-36268a0d-4da4-4c2a-9d95-23b02e093a3a.png)
+![-db](https://user-images.githubusercontent.com/89172742/165842500-56b55494-41ce-4228-95e9-07e4d5275511.png)
+
 [DB Schema link](https://dbdiagram.io/d/6267322c95e7f23c616f4457)
 
 # **Database Schema**
@@ -23,6 +24,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
+| price       | decimal   | not null              |
 | description | text      | not null              |
 | genre       | string    | not null              |
 | releasedate | date      | not null              |
