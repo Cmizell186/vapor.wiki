@@ -16,9 +16,6 @@
 | age         | integer   | not null                  |
 | password    | string    | not null                  |
 | profilepic  | text      | not null                  |
-| creditcard  | integer   | not null                  |
-| created_at  | datetime  | not null                  |
-| updated-at  | datetime  | not null                  |
 
 ## `Games`
 
@@ -30,8 +27,6 @@
 | genre       | string    | not null              |
 | releasedate | date      | not null              |
 | ismature    | boolean   | not null              |
-| created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
 
 * `userId` references `users` table
 
@@ -44,11 +39,8 @@
 | content       | text      | not null              |
 | gameid        | int       | not null              |
 | userId        | integer   | not null, foreign key |
-| created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
 
 * `userId` references `users` table
-* `fauxCommentId` references `fauxcomments` table
 
 ## `Cart`
 
@@ -59,8 +51,6 @@
 | gameId        | integer   | not null, indexed, foreign key |
 
 * `userId` references `users` table
-* `fauxTweetId` references `fauxtweets` table
-* `fauxCommentId` references `fauxcomments` table
 
 ## `Library`
 
@@ -75,7 +65,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| tagId        | integer   | not null, indexed, foreign key |
+| tagId         | integer   | not null, indexed, foreign key |
 | gameId        | integer   | not null, indexed, foreign key |
 
 ## `Tags`
