@@ -46,23 +46,12 @@
 
 * `user_id` references `users` table
 
-## `Cart`
-
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| userId        | integer   | not null, indexed, foreign key |
-| gameId        | integer   | not null, indexed, foreign key |
-
-* `userId` references `users` table
-
 ## `Library`
 
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| user_id       | integer   | not null, indexed, foreign key |
-| game_id       | integer   | not null, indexed, foreign key |
+| column name   | data type | details                                     |
+|---------------|-----------|---------------------------------------------|
+| user_id       | integer   | not null, indexed, primary key, foreign key |
+| game_id       | integer   | not null, indexed, primary key, foreign key |
 
 ## `Linktag`
 
