@@ -16,7 +16,7 @@
 | email       | string    | not null, indexed, unique |
 | age         | integer   | not null                  |
 | password    | string    | not null                  |
-| profilepic  | text      | not null                  |
+| profile_pic  | text      | not null                  |
 
 ## `Games`
 
@@ -29,17 +29,17 @@
 | genre       | string    | not null              |
 | video       | text      | not null              |
 | img         | text      | not null              |
-| releasedate | date      | not null              |
-| ismature    | boolean   | not null              |
+| release_date | date      | not null              |
+| is_mature    | boolean   | not null              |
 
-* `userId` references `users` table
+* `user_id` references `users` table
 
 ## `Reviews`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| isrecommended | boolean   | not null              |
+| is_recommended | boolean   | not null              |
 | content       | text      | not null              |
 | game_id       | int       | not null              |
 | user_id       | integer   | not null, foreign key |
