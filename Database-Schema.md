@@ -5,7 +5,7 @@
 
 # **Database Schema**
 
-## `users`
+## `Users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -39,8 +39,8 @@
 | game_id        | int       | not null, foreign key |
 | user_id        | integer   | not null, foreign key |
 
-* `game_id` references `games` table
-* `user_id` references `users` table
+* `game_id` references `Games` table
+* `user_id` references `Users` table
 
 
 ## `Library`
@@ -51,8 +51,8 @@
 | user_id       | integer   | not null, indexed, primary key, foreign key |
 | game_id       | integer   | not null, indexed, primary key, foreign key |
 
-* `game_id` references `games` table
-* `user_id` references `users` table
+* `game_id` references `Games` table
+* `user_id` references `Users` table
 
 ## `Tag`
 
@@ -62,8 +62,8 @@
 | genre_id      | integer   | not null, indexed, foreign key |
 | game_id       | integer   | not null, indexed, foreign key |
 
-* `genre_id` references `genre` table
-* `game_id` references `games` table
+* `genre_id` references `Genre` table
+* `game_id` references `Games` table
 
 
 ## `Genre`
