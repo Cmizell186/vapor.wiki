@@ -7,61 +7,66 @@
 
 ## `users`
 
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| firstname   | string    | not null                  |
-| lastname    | string    | not null                  |
-| username    | string    | not null, unique          |
-| email       | string    | not null, indexed, unique |
-| age         | integer   | not null                  |
-| password    | string    | not null                  |
-| profile_pic  | text      | not null                  |
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| username        | string    | not null, unique          |
+| email           | string    | not null, indexed, unique |
+| password        | string    | not null                  |
+| profile_picture | text      | not null                  |
 
 ## `Games`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| title       | string    | not null              |
-| price       | decimal   | not null              |
-| description | text      | not null              |
-| genre       | string    | not null              |
-| video       | text      | not null              |
-| img         | text      | not null              |
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| title        | string    | not null              |
+| price        | decimal   | not null              |
+| description  | text      | not null              |
 | release_date | date      | not null              |
 | is_mature    | boolean   | not null              |
-
-* `user_id` references `users` table
+| video        | text      | not null              |
+| img          | text      | not null              |
+| developer    | string    | not null              |
 
 ## `Reviews`
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
 | is_recommended | boolean   | not null              |
-| content       | text      | not null              |
-| game_id       | int       | not null              |
-| user_id       | integer   | not null, foreign key |
+| content        | text      | not null              |
+| game_id        | int       | not null, foreign key |
+| user_id        | integer   | not null, foreign key |
 
+* `game_id` references `games` table
 * `user_id` references `users` table
+
 
 ## `Library`
 
 | column name   | data type | details                                     |
 |---------------|-----------|---------------------------------------------|
+| is_owned      | boolean   |                                             |
 | user_id       | integer   | not null, indexed, primary key, foreign key |
 | game_id       | integer   | not null, indexed, primary key, foreign key |
 
-## `Linktag`
+* `game_id` references `games` table
+* `user_id` references `users` table
+
+## `Tag`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| tag_id        | integer   | not null, indexed, foreign key |
+| genre_id      | integer   | not null, indexed, foreign key |
 | game_id       | integer   | not null, indexed, foreign key |
 
-## `Tags`
+* `genre_id` references `genre` table
+* `game_id` references `games` table
+
+
+## `Genre`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
