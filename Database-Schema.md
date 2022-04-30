@@ -1,5 +1,5 @@
 
-![-db](https://user-images.githubusercontent.com/89172742/165867956-81e6843d-6624-48d5-80aa-9cc726e70bcc.png)
+![-db](https://user-images.githubusercontent.com/89172742/166089346-29ea2727-b97b-441a-9b42-fc2e2b82093c.png)
 
 [DB Schema link](https://dbdiagram.io/d/6267322c95e7f23c616f4457)
 
