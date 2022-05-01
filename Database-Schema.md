@@ -1,5 +1,5 @@
 
-![-db](https://user-images.githubusercontent.com/89172742/166089346-29ea2727-b97b-441a-9b42-fc2e2b82093c.png)
+![-db](https://user-images.githubusercontent.com/89172742/166166234-406e3f93-5f0d-4fb4-8f2d-c2028420ad04.png)
 
 [DB Schema link](https://dbdiagram.io/d/6267322c95e7f23c616f4457)
 
@@ -48,6 +48,18 @@
 | column name   | data type | details                                     |
 |---------------|-----------|---------------------------------------------|
 | is_owned      | boolean   |                                             |
+| user_id       | integer   | not null, indexed, primary key, foreign key |
+| game_id       | integer   | not null, indexed, primary key, foreign key |
+
+* `game_id` references `Games` table
+* `user_id` references `Users` table
+
+## `Images`
+
+| column name   | data type | details                                     |
+|---------------|-----------|---------------------------------------------|
+| id            | integer   |                                             |
+| image         | string    | not null                                    |
 | user_id       | integer   | not null, indexed, primary key, foreign key |
 | game_id       | integer   | not null, indexed, primary key, foreign key |
 
